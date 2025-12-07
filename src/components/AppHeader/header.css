@@ -1,0 +1,67 @@
+.app-header {
+  background-color: #441e1e;
+  color: white;
+  padding: 0 50px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.logo {
+  height: 50px;
+  width: auto;
+  margin: 10px 0;
+}
+
+.header-content {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.welcome-text {
+  color: white !important;
+  margin-bottom: 20px !important;
+  font-weight: 600 !important;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .app-header {
+    padding: 0 20px;
+    min-height: 250px;
+  }
+  
+  .header-content {
+    padding: 20px 0;
+  }
+  
+  .welcome-text {
+    font-size: 24px !important;
+  }
+  
+  .subtitle {
+    font-size: 14px;
+  }
+}
+.ant-input {
+  border: none !important;
+  padding: 0% !important;
+}
+.ant-input-search .ant-btn{
+  background-color: #83452d98 !important;
+}
+.ant-input-btn:hover {
+  background-color: #633902 !important;
+}
